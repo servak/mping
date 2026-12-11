@@ -4,14 +4,14 @@ go 1.26.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.13.10
-	github.com/jedib0t/go-pretty/v6 v6.9.2
-	github.com/miekg/dns v1.1.73
+	github.com/jedib0t/go-pretty/v6 v6.9.5
+	github.com/miekg/dns v1.1.74
 	github.com/rivo/tview v0.42.0
 	github.com/rivo/uniseg v0.4.7
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/net v0.63.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
